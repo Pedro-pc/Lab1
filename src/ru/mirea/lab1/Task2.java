@@ -4,14 +4,14 @@ public class Task2 {
 
     static void main(String[] args){
         Scanner input = new Scanner(System.in);
-        System.out.println("Quantos numeros queres digitar: ");
+        System.out.println("Сколько цифр вы хотите ввести:");
         int numeros = input.nextInt();
         int quantidade = 0;
         int[] numSel = new int[numeros];
         int soma = 0;
         int i = 0;
         do{
-            System.out.println("Digite os números do teu array:");
+            System.out.println("Введите числа из вашего массива:");
             numSel[quantidade] = input.nextInt();
             quantidade++;
         }while(quantidade<numeros);
@@ -20,8 +20,6 @@ public class Task2 {
             soma = soma+numSel[i];
             i++;
         }
-        System.out.println("SOMA: " + soma);
-
         // 3. Encontrar o maior e o menor número
         int max = numSel[0];
         int min = numSel[0];
@@ -39,9 +37,9 @@ public class Task2 {
             i++;
         }
         // 4. Mostrar os resultados
-        System.out.println("Soma: " + soma);
-        System.out.println("Maior numero: " + max);
-        System.out.println("Menor numero: " + min);
+        System.out.println("СУМА: " + soma);
+        System.out.println("MAX: " + max);
+        System.out.println("MIN: " + min);
     }
 }
 
