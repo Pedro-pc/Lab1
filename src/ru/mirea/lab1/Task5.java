@@ -16,7 +16,7 @@ public class Task5 {
 
         long resposta = factorial(numero);
 
-        System.out.println("Factorial de " + numero + " = " + resposta);
+        System.out.println("Факториал " + numero + " = " + resposta);
     }
 }
 
